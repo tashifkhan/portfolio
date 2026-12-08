@@ -56,7 +56,11 @@ export default function RootLayout({
 							sizes="100vw"
 						/>
 					</div>
-					<Analytics />
+					<Analytics
+						scriptSrc="/_va/script.js"
+						viewEndpoint="/_va/view"
+						eventEndpoint="/_va/event"
+					/>
 					<TooltipStatsProvider
 						githubUsername="tashifkhan"
 						leetcodeUsername="khan-tashif"
